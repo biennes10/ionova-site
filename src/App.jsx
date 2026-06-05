@@ -104,11 +104,11 @@ export default function IonovaLanding() {
         /* ── MOBILE ── */
         @media (max-width: 768px) {
           .hero-section { height:auto; min-height:auto; }
-          .hero-image-bg { position:relative; height:0px; display:block; }
+          .hero-image-bg { display:none; }
           .hero-fade-bottom { display:none; }
-          .hero-title { position:relative; left:auto; right:auto; top:auto; transform:none; text-align:center; padding:20px 20px 0; }
-          .hero-title h1 { font-size:28px !important; }
+          .hero-title { display:none; }
           .hero-form { position:relative; top:auto; transform:none; left:auto; width:100%; border-radius:0; border-left:none; border-right:none; padding:24px 20px 20px; box-shadow:none; }
+          .form-grid-2-last { grid-template-columns:1fr !important; gap:10px; }
           .form-grid-2 { grid-template-columns:1fr 1fr; gap:10px; margin-bottom:10px; }
           .form-grid-2-last { grid-template-columns:1fr 1fr; gap:10px; margin-bottom:16px; }
           .cards-grid { grid-template-columns:1fr; gap:16px; }
